@@ -38,7 +38,7 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 
 ## Explore the tools
 
-**Website deployment:** the static catalogue is ready for GitHub Pages from `main` / `(root)`. See [deployment and referral measurement](PAGES.md). The hosted URL must be enabled in repository settings before using it as a live link.
+**Live interactive catalogue:** [Open Ezostylia Connect](https://ezostylia.github.io/ezostylia-connect/) — search 109 tools, filter 12 categories and copy link cards in Polish, English or German. [Deployment and referral measurement](PAGES.md).
 
 [Browse all 109 tools →](TOOLS.md) | [Visit Ezostylia.com](https://ezostylia.com/narzedzia) | [Existing hosted widgets](https://ezostylia.com/widgets)
 
@@ -71,6 +71,40 @@ Copy this example into an HTML editor, a WordPress Custom HTML block, a blog or 
 
 Open [index.html](index.html) locally in a modern browser for the interactive card builder with search, filters, language selection and copying. Download this repository or the HTML file; no build, API key, installation or external script is needed. The GitHub file view itself is not a hosted app. The [JSON manifest](catalog.json) is provided for discovering routes and labels. These examples are links, not embedded copies of AI services.
 
+## Ready-to-use integration patterns 
+
+Each example is a link to the original hosted tool, not an API, an iframe, or a copy of the Ezostylia engine. No account data, keys, or network scripts are required for these link patterns.
+
+### Choose a toolkit
+
+| Audience | Public link examples |
+|---|---|
+| AI and creativity | [Luna Live](https://ezostylia.com/luna) · [AI tarot](https://ezostylia.com/tarot-ai) · [Prompt generator](https://ezostylia.com/generator-promptow) |
+| Astrology and reflection | [Daily horoscope](https://ezostylia.com/horoskop-dzienny) · [Birth chart](https://ezostylia.com/astro/karta-natalna) · [Moon calendar](https://ezostylia.com/zodiac/moon-calendar) |
+| Everyday tools | [Dream dictionary](https://ezostylia.com/sennik) · [Meditations](https://ezostylia.com/medytacje) · [Name days](https://ezostylia.com/imieniny) |
+
+### Markdown for GitHub, community guides and newsletters
+
+```markdown
+- [Try Luna Live on Ezostylia](https://ezostylia.com/luna)
+- [Explore the daily horoscope](https://ezostylia.com/horoskop-dzienny)
+- [Find a moon calendar](https://ezostylia.com/zodiac/moon-calendar)
+```
+
+### Accessible HTML navigation for a blog or website
+
+```html
+<nav aria-label="Ezostylia tool links">
+  <ul>
+    <li><a href="https://ezostylia.com/luna" rel="nofollow">Luna Live</a></li>
+    <li><a href="https://ezostylia.com/tarot-ai" rel="nofollow">AI tarot</a></li>
+    <li><a href="https://ezostylia.com/astro/karta-natalna" rel="nofollow">Birth chart</a></li>
+  </ul>
+</nav>
+```
+
+In WordPress, use a Custom HTML block; in a no-code builder, use a normal button linked to the hosted tool. Customize or translate the label as needed. For a live interactive card, use the [catalogue](https://ezostylia.github.io/ezostylia-connect/) to generate the appropriate link. For supported widgets and other integrations, refer to the [official widget page](https://ezostylia.com/widgets) or [contact the team](https://ezostylia.com/kontakt). Do not embed authentication pages, invent endpoints or claim affiliation.
+
 ## Polski
 
 Wybierz narzędzie z [katalogu 109 pozycji](TOOLS.md), udostępnij link lub pobierz plik `index.html`, aby tworzyć gotowe karty HTML. Funkcje, logowanie i ewentualne płatności pozostają na Ezostylia.com. Niektóre narzędzia mogą wymagać konta. Nie każda strona docelowa ma osobną wersję we wszystkich językach.
@@ -91,4 +125,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.2 — Pages-ready static catalogue and referral attribution.
+Version 0.1.3 — live catalogue, Google ownership verification preparation and integration examples.
