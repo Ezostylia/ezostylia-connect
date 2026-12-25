@@ -4,6 +4,12 @@
 
 Ezostylia Connect is the official directory of shareable link cards and integration examples for [Ezostylia.com](https://ezostylia.com). Discover Luna AI, astrology, tarot, travel, technology, business and everyday tools. Add a link card to a website, blog or community without copying the hosted technology.
 
+> **Official live tools:** Every tool in this catalogue links to the official [Ezostylia.com](https://ezostylia.com) platform. Visit [Ezostylia.com](https://ezostylia.com) to explore and test the full functionality of the hosted tools; GitHub contains only integration examples and link cards. Some features may require an account or a paid plan.
+>
+> **Oficjalne narzędzia:** Wszystkie pozycje w katalogu prowadzą do oficjalnej platformy [Ezostylia.com](https://ezostylia.com). Tam można sprawdzić pełne działanie wybranego narzędzia. GitHub zawiera jedynie wzory integracji i odnośniki. Niektóre funkcje mogą wymagać konta lub płatnego planu.
+>
+> **Offizielle Live-Werkzeuge:** Alle Einträge führen zur offiziellen Plattform [Ezostylia.com](https://ezostylia.com). Dort kannst du die vollständigen Funktionen der bereitgestellten Werkzeuge ausprobieren. GitHub enthält nur Integrationsbeispiele und Links. Manche Funktionen erfordern ein Konto oder einen kostenpflichtigen Tarif.
+
 ## Explore the tools
 
 [Browse all 109 tools →](TOOLS.md) | [Visit Ezostylia.com](https://ezostylia.com/narzedzia) | [Existing hosted widgets](https://ezostylia.com/widgets)
