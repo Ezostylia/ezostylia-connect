@@ -1,3 +1,7 @@
+[![Ezostylia Connect — AI, Astrology, Tarot and Life Tools](assets/banner.jpg)](https://ezostylia.com/)
+
+*Original promotional artwork — illustration, not an app screenshot. / Oryginalna grafika promocyjna. / Illustrative Werbegrafik.*
+
 # Ezostylia Connect
 
 **109 tool links · 12 categories · PL / EN / DE**
@@ -9,6 +13,28 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 > **Oficjalne narzędzia:** Wszystkie pozycje w katalogu prowadzą do oficjalnej platformy [Ezostylia.com](https://ezostylia.com). Tam można sprawdzić pełne działanie wybranego narzędzia. GitHub zawiera jedynie wzory integracji i odnośniki. Niektóre funkcje mogą wymagać konta lub płatnego planu.
 >
 > **Offizielle Live-Werkzeuge:** Alle Einträge führen zur offiziellen Plattform [Ezostylia.com](https://ezostylia.com). Dort kannst du die vollständigen Funktionen der bereitgestellten Werkzeuge ausprobieren. GitHub enthält nur Integrationsbeispiele und Links. Manche Funktionen erfordern ein Konto oder einen kostenpflichtigen Tarif.
+
+## Experience Ezostylia / Wypróbuj na żywo / Live ausprobieren
+
+[**Open the official website · Otwórz Ezostylia.com · Portal öffnen**](https://ezostylia.com/) | [Luna Live](https://ezostylia.com/luna) | [Browse 109 tools](TOOLS.md)
+
+[![Explore AI, spiritual tools and everyday utilities](assets/gallery.jpg)](MEDIA.md)
+
+*Promotional illustration; actual product images and the video links are in the [media gallery](MEDIA.md).*
+
+<p align="center">
+  <a href="https://play.google.com/store/apps/details?id=com.ezostylia.app"><img src="assets/google-play-tools.png" width="190" alt="Official Google Play published screenshot: categories"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ezostylia.app"><img src="assets/google-play-astrology.png" width="240" alt="Official Google Play published screenshot: astrology"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.ezostylia.app"><img src="assets/google-play-ai.png" width="210" alt="Official Google Play published screenshot: AI chat"></a>
+</p>
+
+*Published screenshots from the official [Google Play listing](https://play.google.com/store/apps/details?id=com.ezostylia.app); the current application may look different.*
+
+[**Android — Google Play**](https://play.google.com/store/apps/details?id=com.ezostylia.app) · [Promotional film](https://ezostylia.com/filmy/ezostylia-promo-1/) · [YouTube](https://www.youtube.com/@ezostylia) · [Media kit](https://ezostylia.com/media-kit.html) · [Business & developer partnerships](https://ezostylia.com/wspolpraca-b2b)
+
+<a href="https://ezostylia.com/"><img src="assets/qr.png" width="120" alt="Scan to open the official Ezostylia.com platform"></a>
+
+**Scan the QR code to visit Ezostylia.com. / Zeskanuj kod i odwiedź Ezostylia.com. / Scanne den Code und öffne Ezostylia.com.**
 
 ## Explore the tools
 
@@ -63,4 +89,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.0.
+Version 0.1.1 — media gallery and official product links.
