@@ -38,6 +38,8 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 
 ## Explore the tools
 
+**Website deployment:** the static catalogue is ready for GitHub Pages from `main` / `(root)`. See [deployment and referral measurement](PAGES.md). The hosted URL must be enabled in repository settings before using it as a live link.
+
 [Browse all 109 tools →](TOOLS.md) | [Visit Ezostylia.com](https://ezostylia.com/narzedzia) | [Existing hosted widgets](https://ezostylia.com/widgets)
 
 | Category | Tools | Try a featured tool |
@@ -89,4 +91,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.1 — media gallery and official product links.
+Version 0.1.2 — Pages-ready static catalogue and referral attribution.
