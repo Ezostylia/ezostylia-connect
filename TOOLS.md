@@ -1,6 +1,12 @@
 # Ezostylia Connect — Tool directory / Katalog narzędzi / Werkzeugverzeichnis
 
-Choose a tool on the official website. These are links to hosted services, not copies of their source code. Some tools may require an account or offer paid features. When a dedicated language route is not listed, the respective public page opens in its default language.
+> **Official live tools:** Every tool in this catalogue links to the official [Ezostylia.com](https://ezostylia.com) platform. Visit [Ezostylia.com](https://ezostylia.com) to explore and test the full functionality of the hosted tools; GitHub contains only integration examples and link cards. Some features may require an account or a paid plan.
+>
+> **Oficjalne narzędzia:** Wszystkie pozycje w katalogu prowadzą do oficjalnej platformy [Ezostylia.com](https://ezostylia.com). Tam można sprawdzić pełne działanie wybranego narzędzia. GitHub zawiera jedynie wzory integracji i odnośniki. Niektóre funkcje mogą wymagać konta lub płatnego planu.
+>
+> **Offizielle Live-Werkzeuge:** Alle Einträge führen zur offiziellen Plattform [Ezostylia.com](https://ezostylia.com). Dort kannst du die vollständigen Funktionen der bereitgestellten Werkzeuge ausprobieren. GitHub enthält nur Integrationsbeispiele und Links. Manche Funktionen erfordern ein Konto oder einen kostenpflichtigen Tarif.
+
+These are links to hosted services, not copies of their source code. Some tools may require an account or offer paid features. When a dedicated language route is not listed, the respective public page opens in its default language.
 
 ## Luna & AI — Luna i AI (10)
 
