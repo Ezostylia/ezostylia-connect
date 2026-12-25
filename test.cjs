@@ -1,0 +1,54 @@
+// Dependency-free smoke tests. Run: node test.cjs
+const assert=require("node:assert/strict");
+const fs=require("node:fs");
+const vm=require("node:vm");
+const path=require("node:path");
+const markup=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
+const manifest=JSON.parse(fs.readFileSync(path.join(__dirname,"catalog.json"),"utf8"));
+const source=markup.match(/<script>([\s\S]*?)<\/script>/)[1];
+const elements=new Map();
+class Element {
+  constructor(tag){this.tagName=tag;this.children=[];this.events={};this.attributes={};this.value="";this.dataset={};this.hidden=false;this.textContent="";this.open=false}
+  append(...children){this.children.push(...children)}
+  replaceChildren(...children){this.children=children}
+  setAttribute(k,v){this.attributes[k]=v}
+  addEventListener(type,fn){this.events[type]=fn}
+  showModal(){this.open=true}
+  close(){this.open=false}
+  select(){}
+}
+const langButtons=["pl","en","de"].map(lang=>{const b=new Element("button");b.dataset.lang=lang;return b});
+const document={
+  documentElement:{lang:"pl"},
+  getElementById(id){if(!elements.has(id))elements.set(id,new Element(id));return elements.get(id)},
+  createElement(tag){return new Element(tag)},
+  querySelectorAll(){return langButtons}
+};
+const ctx=vm.createContext({document,navigator:{}});
+vm.runInContext(source,ctx);
+const run=expression=>vm.runInContext(expression,ctx);
+const el=id=>document.getElementById(id);
+assert.equal(manifest.tools.length,109);
+assert.equal(new Set(manifest.tools.map(t=>t.id)).size,109);
+assert.equal(JSON.stringify(run("TOOLS")),JSON.stringify(manifest.tools));
+assert.equal(Object.keys(manifest.categories).length,12);
+assert.equal(el("grid").children.length,109);
+for(const tool of manifest.tools)for(const route of Object.values(tool.paths)){assert.match(route,/^\/[a-z0-9/-]+$/);assert.ok(!route.includes("//"));assert.ok(!route.startsWith("/admin"))}
+langButtons[1].events.click();
+assert.equal(document.documentElement.lang,"en");
+el("filters").children[1].events.click();
+assert.equal(el("grid").children.length,10);
+el("search").value="Luna Live";el("search").events.input();
+assert.equal(el("grid").children.length,1);
+assert.equal(run('url(TOOLS[0],"en")'),"https://ezostylia.com/luna");
+assert.match(run('snippet(TOOLS[0],"en")'),/href="https:\/\/ezostylia.com\/luna"/);
+assert.match(run('snippet(TOOLS[0],"en")'),/noopener noreferrer nofollow/);
+assert.equal(run('escapeHTML("<&>")'),"&lt;&amp;&gt;");
+el("search").value="not-a-result";el("search").events.input();
+assert.equal(el("grid").children.length,0);assert.equal(el("empty").hidden,false);
+el("search").value="";
+langButtons[2].events.click();
+el("filters").children[0].events.click();
+assert.equal(el("grid").children.length,109);
+assert.equal(document.documentElement.lang,"de");
+(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: manifest, 109 unique cards, 12 categories, language switches, filtering/search, HTTPS link templates, HTML escaping, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
