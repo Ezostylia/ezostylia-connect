@@ -38,6 +38,12 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 
 **Scan the QR code to visit Ezostylia.com. / Zeskanuj kod i odwiedź Ezostylia.com. / Scanne den Code und öffne Ezostylia.com.**
 
+## Original card collections / Autorskie karty / Originalkarten
+
+[![Karty Szeptuchy — The Star](assets/card-previews/szeptuchy-gwiazda.jpg)](https://ezostylia.github.io/ezostylia-connect/card-previews.html) [![Karty Ochrony Wojownika Światła — concept preview](assets/card-previews/wojownik-swiatla.jpg)](https://ezostylia.github.io/ezostylia-connect/card-previews.html)
+
+[**Official card preview gallery / Galeria kart / Karten-Galerie**](https://ezostylia.github.io/ezostylia-connect/card-previews.html) — selected, watermarked JPG previews; full resolution and source decks are not included. **Produkcja: Ezostylia · Właściciel: Ezostylia**. Share unchanged according to the separate [preview sharing terms](CARD-PREVIEWS.md).
+
 ## Related Ezostylia projects
 
 [Damianwojownik](https://github.com/Damianwojownik) hosts related public projects, including [Ezostylia: Awakened](https://github.com/Damianwojownik/ezostylia-awakened). The official live tool directory is Ezostylia Connect; proprietary hosted functionality remains on [Ezostylia.com](https://ezostylia.com/).
@@ -145,4 +151,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.6 — visible source, production and owner credits on all HTML cards in PL, EN and DE.
+Version 0.1.7 — official watermarked card preview gallery, with distinct sharing terms; retains 109 HTML link cards with source, producer and owner credits.

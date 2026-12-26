@@ -11,6 +11,8 @@ Expected project URL: https://ezostylia.github.io/ezostylia-connect/
 
 The root has an entry point, a `.nojekyll` marker, a self-contained JavaScript interface, 109 real HTML cards visible before JavaScript executes (or when JavaScript is unavailable), social metadata and a sitemap. The site does not use a third-party analytics script or collect visitors' personal details. It is an informational catalogue and does not process payments, logins or AI conversations.
 
+The separate static `card-previews.html` gallery serves only same-origin, marked JPG previews; no original art archives or full-resolution files are included. Its separate sharing terms are in `CARD-PREVIEWS.md`.
+
 Sitemap after deployment: https://ezostylia.github.io/ezostylia-connect/sitemap.xml
 
 ## Measure actual referrals on the official website

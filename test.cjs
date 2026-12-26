@@ -28,7 +28,13 @@ const ctx=vm.createContext({document,navigator:{}});
 vm.runInContext(source,ctx);
 const run=expression=>vm.runInContext(expression,ctx);
 const el=id=>document.getElementById(id);
-assert.equal(manifest.version,"0.1.6");
+assert.equal(manifest.version,"0.1.7");
+const gallery=fs.readFileSync(path.join(__dirname,"card-previews.html"),"utf8");
+assert.ok(markup.includes('href="card-previews.html"'));
+assert.ok(gallery.includes("Produkcja: Ezostylia · Właściciel: Ezostylia"));
+for(const name of ["szeptuchy-mag.jpg","szeptuchy-gwiazda.jpg","szeptuchy-ksiezyc.jpg","wojownik-swiatla.jpg"]){assert.ok(gallery.includes("assets/card-previews/"+name));assert.ok(fs.statSync(path.join(__dirname,"assets/card-previews",name)).size<100000);}
+assert.ok(fs.readFileSync(path.join(__dirname,"sitemap.xml"),"utf8").includes("/card-previews.html"));
+assert.ok(gallery.includes('download>Pobierz JPG / Download'));
 const expectedCredit={pl:"Produkcja: Ezostylia · Właściciel: Ezostylia",en:"Production: Ezostylia · Owner: Ezostylia",de:"Produktion: Ezostylia · Eigentümer: Ezostylia"};
 assert.equal(manifest.tools.length,109);
 assert.equal(new Set(manifest.tools.map(t=>t.id)).size,109);

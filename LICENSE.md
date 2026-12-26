@@ -4,6 +4,8 @@ Version 1.1 · 26 December 2026
 
 Copyright © 2026 Ezostylia. All rights reserved except for the permission below and rights otherwise available under applicable law and GitHub's terms.
 
+The separate [card-preview sharing terms](CARD-PREVIEWS.md) apply specifically to the marked JPG previews in the official gallery. Other artwork is not included in the link-card permission.
+
 ## English
 
 You may, free of charge, copy, adapt the presentation of (including labels, styles and layout), and publish or embed the generated HTML link cards and the link-card integration examples from this release on personal or commercial websites, blogs, apps or communities, solely to direct visitors to the corresponding public Ezostylia.com services.
