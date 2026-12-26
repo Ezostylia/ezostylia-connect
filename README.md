@@ -16,6 +16,17 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 >
 > **Offizielle Live-Werkzeuge:** Alle Einträge führen zur offiziellen Plattform [Ezostylia.com](https://ezostylia.com). Dort kannst du die vollständigen Funktionen der bereitgestellten Werkzeuge ausprobieren. GitHub enthält nur Integrationsbeispiele und Links. Manche Funktionen erfordern ein Konto oder einen kostenpflichtigen Tarif.
 
+## Ezostylia Connect Business · MCP · 0.4.0 beta
+
+[![Ezostylia Connect Business • Wersja testowa](business/Ezostylia-Connect.png)](https://ezostylia.github.io/ezostylia-connect/business/)
+
+**Porównaj faktury FA(2) i FA(3) na komputerze.** Sprawdź powtórzenia i kwoty według walut. Jeśli chcesz, przekaż wybranemu klientowi MCP tylko kod podsumowania. Zacznij od dwóch fikcyjnych dokumentów w paczce.
+
+[**Pobierz wtyczkę ZIP**](https://ezostylia.github.io/ezostylia-connect/business/Ezostylia-Connect-Business-0.4.0-PL.zip) · [Zobacz demo](https://ezostylia.github.io/ezostylia-connect/business/) · [Instrukcja i testy](business/README.md) · [Licencja wtyczki](business/LICENSE.md)
+
+**EN** Free test version for local Polish invoice summaries. Share only the totals you choose.  
+**DE** Kostenlose Testversion für polnische XML-Rechnungen. Du entscheidest, welche Summen du weitergibst.
+
 ## Experience Ezostylia / Wypróbuj na żywo / Live ausprobieren
 
 [**Open the official website · Otwórz Ezostylia.com · Portal öffnen**](https://ezostylia.com/) | [Luna Live](https://ezostylia.com/luna) | [Browse 109 tools](TOOLS.md)
