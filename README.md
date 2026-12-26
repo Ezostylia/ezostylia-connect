@@ -38,6 +38,10 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 
 **Scan the QR code to visit Ezostylia.com. / Zeskanuj kod i odwiedź Ezostylia.com. / Scanne den Code und öffne Ezostylia.com.**
 
+## Related Ezostylia projects
+
+[Damianwojownik](https://github.com/Damianwojownik) hosts related public projects, including [Ezostylia: Awakened](https://github.com/Damianwojownik/ezostylia-awakened). The official live tool directory is Ezostylia Connect; proprietary hosted functionality remains on [Ezostylia.com](https://ezostylia.com/).
+
 ## Explore the tools
 
 **Live interactive catalogue:** [Open Ezostylia Connect](https://ezostylia.github.io/ezostylia-connect/) — search 109 tools, filter 12 categories and copy link cards in Polish, English or German. [Deployment and referral measurement](PAGES.md).
