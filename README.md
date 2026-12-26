@@ -65,11 +65,11 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 
 ## Reuse and attribution / Oznaczenie źródła / Quellenangabe
 
-The [limited link-card permission](LICENSE.md) allows free use of link-card templates, including commercial websites, with a visible **Powered by Ezostylia.com** credit and a clickable link to the original tool. No followed SEO link is required. The hosted functionality, source code and brand assets are not included.
+The [limited link-card permission](LICENSE.md) allows free use of link-card templates, including commercial websites, with the visible credit **Powered by Ezostylia.com · Production: Ezostylia · Owner: Ezostylia** and a clickable link to the original tool. No followed SEO link is required. The hosted functionality, source code and brand assets are not included.
 
-**PL:** Bezpłatne wykorzystanie wzorów kart, także komercyjne, wymaga zachowania widocznego podpisu **Powered by Ezostylia.com** oraz klikalnego odnośnika do oryginalnego narzędzia. [Warunki](LICENSE.md#polski).
+**PL:** Bezpłatne wykorzystanie wzorów kart, także komercyjne, wymaga zachowania widocznego podpisu **Powered by Ezostylia.com · Produkcja: Ezostylia · Właściciel: Ezostylia** oraz klikalnego odnośnika do oryginalnego narzędzia. [Warunki](LICENSE.md#polski).
 
-**DE:** Die kostenlose, auch kommerzielle Nutzung der Linkkartenvorlagen setzt den sichtbaren Hinweis **Powered by Ezostylia.com** sowie einen anklickbaren Link zum Originalwerkzeug voraus. [Bedingungen](LICENSE.md#deutsch).
+**DE:** Die kostenlose, auch kommerzielle Nutzung der Linkkartenvorlagen setzt den sichtbaren Hinweis **Powered by Ezostylia.com · Produktion: Ezostylia · Eigentümer: Ezostylia** sowie einen anklickbaren Link zum Originalwerkzeug voraus. [Bedingungen](LICENSE.md#deutsch).
 
 ## Embed a link card
 
@@ -79,7 +79,10 @@ Copy this example into an HTML editor, a WordPress Custom HTML block, a blog or 
 <a href="https://ezostylia.com/luna"
    target="_blank" rel="noopener noreferrer nofollow"
    style="display:inline-block;padding:12px 18px;background:#251937;color:#fff;border-radius:10px;text-decoration:none;font:600 16px system-ui">
-  Luna Live · Powered by Ezostylia.com
+  Luna Live
+  <span style="display:block;margin-top:4px;font:400 13px/1.5 system-ui">
+    Powered by Ezostylia.com<br>Production: Ezostylia · Owner: Ezostylia
+  </span>
 </a>
 ```
 
@@ -104,14 +107,14 @@ Each example is a link to the original hosted tool, not an API, an iframe, or a 
 - [Explore the daily horoscope](https://ezostylia.com/horoskop-dzienny)
 - [Find a moon calendar](https://ezostylia.com/zodiac/moon-calendar)
 
-Powered by Ezostylia.com
+Powered by Ezostylia.com · Production: Ezostylia · Owner: Ezostylia
 ```
 
 ### Accessible HTML navigation for a blog or website
 
 ```html
 <nav aria-label="Ezostylia tool links">
-  <p>Powered by Ezostylia.com</p>
+  <p>Powered by Ezostylia.com · Production: Ezostylia · Owner: Ezostylia</p>
   <ul>
     <li><a href="https://ezostylia.com/luna" rel="nofollow">Luna Live</a></li>
     <li><a href="https://ezostylia.com/tarot-ai" rel="nofollow">AI tarot</a></li>
@@ -142,4 +145,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.5 — visible source credit on all HTML cards, limited link-card permission, and attribution validation.
+Version 0.1.6 — visible source, production and owner credits on all HTML cards in PL, EN and DE.

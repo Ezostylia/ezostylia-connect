@@ -22,7 +22,7 @@ Clicks on **Open tool** (including the static HTML cards) and **Try live** use t
 - `utm_campaign=ezostylia_connect`
 - `utm_content=<public tool identifier>`
 
-Copied HTML and shared URLs remain clean and do not contain campaign parameters. HTML link cards include a visible Powered by Ezostylia.com credit and a link to the original tool as described in the [limited link-card permission](LICENSE.md). Parameters identify source and tool only; no personal information is added. No analytics requests are made by this catalogue. Attribution is recorded only according to the official destination's analytics setup and visitor consent.
+Copied HTML and shared URLs remain clean and do not contain campaign parameters. HTML link cards include visible Powered by Ezostylia.com, production and ownership credits and a link to the original tool as described in the [limited link-card permission](LICENSE.md). Parameters identify source and tool only; no personal information is added. No analytics requests are made by this catalogue. Attribution is recorded only according to the official destination's analytics setup and visitor consent.
 
 On the destination's Google Analytics 4 property, use Traffic acquisition and filter by session campaign **ezostylia_connect** or session source/medium **github / referral**. Monitor sessions, engaged sessions, users, landing pages and key events when available; do not treat GitHub views, link clicks or Google impressions as equivalent to destination sessions. Do not infer missing data as zero. GA4 access is needed to verify actual figures.
 

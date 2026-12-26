@@ -28,7 +28,8 @@ const ctx=vm.createContext({document,navigator:{}});
 vm.runInContext(source,ctx);
 const run=expression=>vm.runInContext(expression,ctx);
 const el=id=>document.getElementById(id);
-assert.equal(manifest.version,"0.1.5");
+assert.equal(manifest.version,"0.1.6");
+const expectedCredit={pl:"Produkcja: Ezostylia · Właściciel: Ezostylia",en:"Production: Ezostylia · Owner: Ezostylia",de:"Produktion: Ezostylia · Eigentümer: Ezostylia"};
 assert.equal(manifest.tools.length,109);
 assert.equal(new Set(manifest.tools.map(t=>t.id)).size,109);
 assert.equal(JSON.stringify(run("TOOLS")),JSON.stringify(manifest.tools));
@@ -62,7 +63,8 @@ for(const [i,language] of ["pl","en","de"].entries()){
     assert.ok(link.attributes["aria-label"].includes(tool.title[language]));
     const snippet=run("snippet("+JSON.stringify(tool)+","+JSON.stringify(language)+")");
     assert.ok(snippet.includes('href="https://ezostylia.com'+tool.paths[language]+'"'));
-    assert.ok(snippet.endsWith(" · Powered by Ezostylia.com</a>"));
+    assert.ok(snippet.includes("Powered by Ezostylia.com<br>"));
+    assert.ok(snippet.endsWith(expectedCredit[language]+"</span></a>"));
     assert.ok(snippet.includes('rel="noopener noreferrer nofollow"'));
     assert.ok(!snippet.includes("utm_"));
   }
@@ -84,4 +86,4 @@ langButtons[2].events.click();
 el("filters").children[0].events.click();
 assert.equal(el("grid").children.length,109);
 assert.equal(document.documentElement.lang,"de");
-(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: 109 static cards, 327 language-specific links, 36 category filters, Google verification, source credit in all 327 snippets, localized reuse terms, search, labels, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
+(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: 109 static cards, 327 language-specific links, 36 category filters, Google verification, source, producer and owner credits in all 327 snippets, localized reuse terms, search, labels, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
