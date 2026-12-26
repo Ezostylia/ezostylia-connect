@@ -94,6 +94,10 @@ Copy this example into an HTML editor, a WordPress Custom HTML block, a blog or 
 
 Open [index.html](index.html) locally in a modern browser for the interactive card builder with search, filters, language selection and copying. Download this repository or the HTML file; no build, API key, installation or external script is needed. The GitHub file view itself is not a hosted app. The [JSON manifest](catalog.json) is provided for discovering routes and labels. These examples are links, not embedded copies of AI services.
 
+## Ready-to-use toolkits / Gotowe zestawy / Werkzeugpakete
+
+[**Open nine curated toolkits**](https://ezostylia.github.io/ezostylia-connect/toolkits.html) — AI and creativity, astrology, tarot and symbolism, reflection, technology, travel, home, business and games. Each toolkit is available in PL / EN / DE, with a copyable HTML list and a plain-text list with clean original links and visible source, production and owner credits. No hosted source code, login, build or API keys are required.
+
 ## Ready-to-use integration patterns 
 
 Each example is a link to the original hosted tool, not an API, an iframe, or a copy of the Ezostylia engine. No account data, keys, or network scripts are required for these link patterns.
@@ -149,6 +153,6 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 ## Validation
 
-Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
+Run `node test.cjs` and `node test-toolkits.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.7 — official watermarked card preview gallery, with distinct sharing terms; retains 109 HTML link cards with source, producer and owner credits.
+Version 0.1.8 — nine shareable toolkits in three languages; retains the watermarked preview gallery and 109 HTML link cards with source, producer and owner credits.

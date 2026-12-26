@@ -28,7 +28,7 @@ const ctx=vm.createContext({document,navigator:{}});
 vm.runInContext(source,ctx);
 const run=expression=>vm.runInContext(expression,ctx);
 const el=id=>document.getElementById(id);
-assert.equal(manifest.version,"0.1.7");
+assert.equal(manifest.version,"0.1.8");
 const gallery=fs.readFileSync(path.join(__dirname,"card-previews.html"),"utf8");
 assert.ok(markup.includes('href="card-previews.html"'));
 assert.ok(gallery.includes("Produkcja: Ezostylia · Właściciel: Ezostylia"));

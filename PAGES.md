@@ -11,6 +11,8 @@ Expected project URL: https://ezostylia.github.io/ezostylia-connect/
 
 The root has an entry point, a `.nojekyll` marker, a self-contained JavaScript interface, 109 real HTML cards visible before JavaScript executes (or when JavaScript is unavailable), social metadata and a sitemap. The site does not use a third-party analytics script or collect visitors' personal details. It is an informational catalogue and does not process payments, logins or AI conversations.
 
+The static `toolkits.html` page groups 36 existing tool links into nine themed collections. Copyable HTML and plain-text lists use clean original links and visible ownership credits. It is discoverable in the sitemap and readable without JavaScript.
+
 The separate static `card-previews.html` gallery serves only same-origin, marked JPG previews; no original art archives or full-resolution files are included. Its separate sharing terms are in `CARD-PREVIEWS.md`.
 
 Sitemap after deployment: https://ezostylia.github.io/ezostylia-connect/sitemap.xml
@@ -30,4 +32,4 @@ On the destination's Google Analytics 4 property, use Traffic acquisition and fi
 
 ## Validation
 
-Run `node test.cjs`. Verify browser rendering (desktop/mobile), Pages deployment status, live URLs and analytics attribution separately before announcing results.
+Run `node test.cjs` and `node test-toolkits.cjs`. Verify browser rendering (desktop/mobile), Pages deployment status, live URLs and analytics attribution separately before announcing results.
