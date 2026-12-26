@@ -63,6 +63,14 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 | Finance & business | 6 | [Home budget](https://ezostylia.com/home-budget) |
 | Games | 4 | [Ezostylia games](https://ezostylia.com/gry) |
 
+## Reuse and attribution / Oznaczenie źródła / Quellenangabe
+
+The [limited link-card permission](LICENSE.md) allows free use of link-card templates, including commercial websites, with a visible **Powered by Ezostylia.com** credit and a clickable link to the original tool. No followed SEO link is required. The hosted functionality, source code and brand assets are not included.
+
+**PL:** Bezpłatne wykorzystanie wzorów kart, także komercyjne, wymaga zachowania widocznego podpisu **Powered by Ezostylia.com** oraz klikalnego odnośnika do oryginalnego narzędzia. [Warunki](LICENSE.md#polski).
+
+**DE:** Die kostenlose, auch kommerzielle Nutzung der Linkkartenvorlagen setzt den sichtbaren Hinweis **Powered by Ezostylia.com** sowie einen anklickbaren Link zum Originalwerkzeug voraus. [Bedingungen](LICENSE.md#deutsch).
+
 ## Embed a link card
 
 Copy this example into an HTML editor, a WordPress Custom HTML block, a blog or community page:
@@ -71,7 +79,7 @@ Copy this example into an HTML editor, a WordPress Custom HTML block, a blog or 
 <a href="https://ezostylia.com/luna"
    target="_blank" rel="noopener noreferrer nofollow"
    style="display:inline-block;padding:12px 18px;background:#251937;color:#fff;border-radius:10px;text-decoration:none;font:600 16px system-ui">
-  Luna Live · Ezostylia
+  Luna Live · Powered by Ezostylia.com
 </a>
 ```
 
@@ -95,12 +103,15 @@ Each example is a link to the original hosted tool, not an API, an iframe, or a 
 - [Try Luna Live on Ezostylia](https://ezostylia.com/luna)
 - [Explore the daily horoscope](https://ezostylia.com/horoskop-dzienny)
 - [Find a moon calendar](https://ezostylia.com/zodiac/moon-calendar)
+
+Powered by Ezostylia.com
 ```
 
 ### Accessible HTML navigation for a blog or website
 
 ```html
 <nav aria-label="Ezostylia tool links">
+  <p>Powered by Ezostylia.com</p>
   <ul>
     <li><a href="https://ezostylia.com/luna" rel="nofollow">Luna Live</a></li>
     <li><a href="https://ezostylia.com/tarot-ai" rel="nofollow">AI tarot</a></li>
@@ -109,7 +120,7 @@ Each example is a link to the original hosted tool, not an API, an iframe, or a 
 </nav>
 ```
 
-In WordPress, use a Custom HTML block; in a no-code builder, use a normal button linked to the hosted tool. Customize or translate the label as needed. For a live interactive card, use the [catalogue](https://ezostylia.github.io/ezostylia-connect/) to generate the appropriate link. For supported widgets and other integrations, refer to the [official widget page](https://ezostylia.com/widgets) or [contact the team](https://ezostylia.com/kontakt). Do not embed authentication pages, invent endpoints or claim affiliation.
+In WordPress, use a Custom HTML block; in a no-code builder, use a normal button linked to the hosted tool. Customize or translate the label as needed while preserving the visible source credit and original link when reusing the template. For a live interactive card, use the [catalogue](https://ezostylia.github.io/ezostylia-connect/) to generate the appropriate link. For supported widgets and other integrations, refer to the [official widget page](https://ezostylia.com/widgets) or [contact the team](https://ezostylia.com/kontakt). Do not embed authentication pages, invent endpoints or claim affiliation.
 
 ## Polski
 
@@ -123,7 +134,7 @@ Wähle ein Werkzeug aus dem [Verzeichnis mit 109 Einträgen](TOOLS.md), teile de
 
 The directory itself makes no background network requests, collects no personal data, and contains only public-facing link templates. The hosted service's own rules apply when visitors open a tool. Links were curated from application routes; individual live availability and complete destination translations may vary. Tarot, astrology and numerology are offered for reflection/entertainment. No artificial ratings, forced followed backlinks, or misleading claims.
 
-You may use the generated cards as links to the official service. No permission to copy, impersonate, redistribute or operate the proprietary Ezostylia service, models or brand assets is granted by these examples. No open-source license for the proprietary engines is offered.
+Reuse of the generated cards and integration examples is governed by the [limited link-card permission](LICENSE.md). Ordinary independent links do not require that permission. The examples do not grant rights to the proprietary Ezostylia services, engines, models or brand assets.
 
 See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.com/kontakt).
 
@@ -131,4 +142,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.4 — crawlable HTML cards, accessible link labels and expanded catalogue validation.
+Version 0.1.5 — visible source credit on all HTML cards, limited link-card permission, and attribution validation.

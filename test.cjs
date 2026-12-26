@@ -28,6 +28,7 @@ const ctx=vm.createContext({document,navigator:{}});
 vm.runInContext(source,ctx);
 const run=expression=>vm.runInContext(expression,ctx);
 const el=id=>document.getElementById(id);
+assert.equal(manifest.version,"0.1.5");
 assert.equal(manifest.tools.length,109);
 assert.equal(new Set(manifest.tools.map(t=>t.id)).size,109);
 assert.equal(JSON.stringify(run("TOOLS")),JSON.stringify(manifest.tools));
@@ -47,6 +48,8 @@ const staticMarkup=markup.split("<script>")[0];
 assert.equal((staticMarkup.match(/<article class="card">/g)||[]).length,109);
 for(const tool of manifest.tools){const href=run("trackedUrl("+JSON.stringify(tool)+",\"pl\")").replaceAll("&","&amp;");assert.ok(staticMarkup.includes('href="'+href+'"'),"Missing static URL for "+tool.id);}
 assert.ok(staticMarkup.includes('name="google-site-verification"'));
+assert.ok(staticMarkup.includes('id="terms" href="https://github.com/Ezostylia/ezostylia-connect/blob/main/LICENSE.md"'));
+assert.match(fs.readFileSync(path.join(__dirname,"LICENSE.md"),"utf8"),/Powered by Ezostylia\.com/);
 for(const [i,language] of ["pl","en","de"].entries()){
   langButtons[i].events.click();
   el("filters").children[0].events.click();
@@ -57,7 +60,14 @@ for(const [i,language] of ["pl","en","de"].entries()){
     assert.equal(card.children[1].textContent,tool.title[language]);
     assert.equal(link.href,run("trackedUrl("+JSON.stringify(tool)+","+JSON.stringify(language)+")"));
     assert.ok(link.attributes["aria-label"].includes(tool.title[language]));
+    const snippet=run("snippet("+JSON.stringify(tool)+","+JSON.stringify(language)+")");
+    assert.ok(snippet.includes('href="https://ezostylia.com'+tool.paths[language]+'"'));
+    assert.ok(snippet.endsWith(" · Powered by Ezostylia.com</a>"));
+    assert.ok(snippet.includes('rel="noopener noreferrer nofollow"'));
+    assert.ok(!snippet.includes("utm_"));
   }
+  assert.ok(el("seo").textContent.includes("Powered by Ezostylia.com"));
+  assert.ok(el("terms").textContent.length>0);
   for(const [j,cat] of Object.keys(manifest.categories).entries()){
     el("filters").children[j+1].events.click();
     assert.equal(el("grid").children.length,manifest.tools.filter(t=>t.category===cat).length);
@@ -74,4 +84,4 @@ langButtons[2].events.click();
 el("filters").children[0].events.click();
 assert.equal(el("grid").children.length,109);
 assert.equal(document.documentElement.lang,"de");
-(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: 109 static cards, 327 language-specific links, 36 category filters, Google verification, search, labels, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
+(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: 109 static cards, 327 language-specific links, 36 category filters, Google verification, source credit in all 327 snippets, localized reuse terms, search, labels, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});

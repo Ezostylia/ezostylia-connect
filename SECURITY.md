@@ -1,6 +1,6 @@
 # Security and privacy
 
-The Connect v0.1 directory has no network calls, forms, trackers, storage of user inputs, tokens, payment links or third-party scripts. Copied HTML is an ordinary HTTPS link to the official Ezostylia domain. Inputs are used only for local filtering. The hosted service's own rules apply after visitors navigate away.
+The Connect v0.1 directory has no network calls, forms, trackers, storage of user inputs, tokens, payment links or third-party scripts. Copied HTML is an ordinary HTTPS link to the official Ezostylia domain with a visible Powered by Ezostylia.com credit. The [limited link-card permission](LICENSE.md) does not require followed backlinks or include access to hosted engines. Inputs are used only for local filtering. The hosted service's own rules apply after visitors navigate away.
 
 The directory is **not** an authorization system or a proxy. No account session, production repository, API credential, admin endpoint, AI system prompt, private memory, proprietary algorithm or user record may enter the public repository. The public route list is a curated set of customer-facing destinations, not an export of the private app.
 
