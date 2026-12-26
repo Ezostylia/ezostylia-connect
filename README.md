@@ -6,6 +6,8 @@
 
 **109 tool links · 12 categories · PL / EN / DE**
 
+[**Open the live catalogue / Otwórz katalog / Live-Katalog öffnen**](https://ezostylia.github.io/ezostylia-connect/)
+
 Ezostylia Connect is the official directory of shareable link cards and integration examples for [Ezostylia.com](https://ezostylia.com). Discover Luna AI, astrology, tarot, travel, technology, business and everyday tools. Add a link card to a website, blog or community without copying the hosted technology.
 
 > **Official live tools:** Every tool in this catalogue links to the official [Ezostylia.com](https://ezostylia.com) platform. Visit [Ezostylia.com](https://ezostylia.com) to explore and test the full functionality of the hosted tools; GitHub contains only integration examples and link cards. Some features may require an account or a paid plan.
@@ -125,4 +127,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 
 Run `node test.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
-Version 0.1.3 — live catalogue, Google ownership verification preparation and integration examples.
+Version 0.1.4 — crawlable HTML cards, accessible link labels and expanded catalogue validation.

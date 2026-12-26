@@ -43,7 +43,27 @@ assert.equal(el("grid").children.length,1);
 assert.equal(run('url(TOOLS[0],"en")'),"https://ezostylia.com/luna");
 assert.equal(run('trackedUrl(TOOLS[0],"en")'),"https://ezostylia.com/luna?utm_source=github&utm_medium=referral&utm_campaign=ezostylia_connect&utm_content=luna");
 assert.ok(!run('snippet(TOOLS[0],"en")').includes("utm_"));
-const fallbackMarkup=markup.match(/<noscript>([\s\S]*?)<\/noscript>/)[1];assert.equal((fallbackMarkup.match(/<li><a href=/g)||[]).length,109);
+const staticMarkup=markup.split("<script>")[0];
+assert.equal((staticMarkup.match(/<article class="card">/g)||[]).length,109);
+for(const tool of manifest.tools){const href=run("trackedUrl("+JSON.stringify(tool)+",\"pl\")").replaceAll("&","&amp;");assert.ok(staticMarkup.includes('href="'+href+'"'),"Missing static URL for "+tool.id);}
+assert.ok(staticMarkup.includes('name="google-site-verification"'));
+for(const [i,language] of ["pl","en","de"].entries()){
+  langButtons[i].events.click();
+  el("filters").children[0].events.click();
+  el("search").value="";el("search").events.input();
+  assert.equal(el("grid").children.length,109);
+  for(const [j,tool] of manifest.tools.entries()){
+    const card=el("grid").children[j];const link=card.children[2].children[0];
+    assert.equal(card.children[1].textContent,tool.title[language]);
+    assert.equal(link.href,run("trackedUrl("+JSON.stringify(tool)+","+JSON.stringify(language)+")"));
+    assert.ok(link.attributes["aria-label"].includes(tool.title[language]));
+  }
+  for(const [j,cat] of Object.keys(manifest.categories).entries()){
+    el("filters").children[j+1].events.click();
+    assert.equal(el("grid").children.length,manifest.tools.filter(t=>t.category===cat).length);
+  }
+}
+
 assert.match(run('snippet(TOOLS[0],"en")'),/href="https:\/\/ezostylia.com\/luna"/);
 assert.match(run('snippet(TOOLS[0],"en")'),/noopener noreferrer nofollow/);
 assert.equal(run('escapeHTML("<&>")'),"&lt;&amp;&gt;");
@@ -54,4 +74,4 @@ langButtons[2].events.click();
 el("filters").children[0].events.click();
 assert.equal(el("grid").children.length,109);
 assert.equal(document.documentElement.lang,"de");
-(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: manifest, 109 unique cards, 12 categories, language switches, filtering/search, HTTPS link templates, HTML escaping, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
+(async()=>{await run('copyText(snippet(TOOLS[0],"pl"))');assert.equal(el("fallback").open,true);assert.match(el("fallbackCode").value,/Ezostylia/);el("closeDialog").events.click();assert.equal(el("fallback").open,false);assert.ok(!/\bfetch\(|<script\s+src=|\.innerHTML\s*=/.test(markup));console.log("PASS: 109 static cards, 327 language-specific links, 36 category filters, Google verification, search, labels, copy fallback, no network/innerHTML.")})().catch(err=>{console.error(err);process.exit(1)});
