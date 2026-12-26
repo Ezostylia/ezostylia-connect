@@ -27,6 +27,18 @@ Ezostylia Connect is the official directory of shareable link cards and integrat
 **EN** Free test version for local Polish invoice summaries. Share only the totals you choose.  
 **DE** Kostenlose Testversion für polnische XML-Rechnungen. Du entscheidest, welche Summen du weitergibst.
 
+## Trio Chat Bridge · MCP · 0.1.0 beta
+
+[![Trio Chat Bridge — photographic marketing illustration](trio/assets/trio-family.webp)](https://ezostylia.github.io/ezostylia-connect/trio/)
+
+**PL:** Przekazuj wybrane wiadomości, zadania i wyniki między rozmowami AI — Firma, Ja, Rodzina.  
+**EN:** Share selected messages, tasks and results across AI conversations — Work, Me, Family.  
+**DE:** Teile ausgewählte Nachrichten, Aufgaben und Ergebnisse zwischen KI-Chats — Arbeit, Ich, Familie.
+
+[**Trio · PL / DE / EN**](https://ezostylia.github.io/ezostylia-connect/trio/) · [Film](trio/trio-preview.mp4) · [Kod źródłowy / Source ZIP](trio/Trio-Chat-Bridge-0.1.0-source.zip) · [Status and documentation](trio/README.md)
+
+Private beta, access by invitation. The ZIP is source code, not a public marketplace installer.
+
 ## Experience Ezostylia / Wypróbuj na żywo / Live ausprobieren
 
 [**Open the official website · Otwórz Ezostylia.com · Portal öffnen**](https://ezostylia.com/) | [Luna Live](https://ezostylia.com/luna) | [Browse 109 tools](TOOLS.md)
@@ -167,3 +179,4 @@ See [security guidance](SECURITY.md) and [contact Ezostylia](https://ezostylia.c
 Run `node test.cjs` and `node test-toolkits.cjs` locally for dependency-free logic/manifest checks. This is not a real-browser or live-site test.
 
 Version 0.1.8 — nine shareable toolkits in three languages; retains the watermarked preview gallery and 109 HTML link cards with source, producer and owner credits.
+
